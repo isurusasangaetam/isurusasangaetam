@@ -65,10 +65,5 @@
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=isurusasangaetam&show_icons=true&theme=transparent&hide_border=true&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isurusasangaetam&layout=compact&theme=transparent&hide_border=true&title_color=E6EDF3&text_color=8B949E" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=isurusasangaetam&theme=transparent&hide_border=true&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </div>
