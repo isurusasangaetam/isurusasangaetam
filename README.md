@@ -1,44 +1,74 @@
-# Hi there, I'm Isuru 👋
+<div align="center">
 
-### 👨‍💻 Developer in Progress
-**Student at University of Peradeniya (Faculty of Science)** • *Based in Sri Lanka 🇱🇰*
+<a href="https://noveira.site">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1000&color=E6EDF3&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Isuru+Sasanga+Etampawala;Full-Stack+Developer+%26+CS+Undergrad;Co-Founder+%40+Noviera+Technologies;Bridging+Web%2C+AI+%26+Embedded+Systems" alt="Typing SVG" />
+</a>
 
-I am a software engineer with a strong foundation in computer science and a passion for bridging the gap between hardware and software. I don't just write code; I build solutions—whether that means architecting scalable full-stack web applications or optimizing low-level firmware for embedded systems.
-
-I am always exploring new technologies and am currently open to opportunities where I can apply my diverse stack to solve real-world problems.
-
----
-
-### 🛠️ Technical Arsenal
-
-**Languages**
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-
-**Web Development (Full Stack)**
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
-**Hardware, Systems & Game Dev**
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Espressif](https://img.shields.io/badge/Espressif-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📬 Let's Connect
-
-Open to collaboration on Full Stack and Embedded projects.
-
-<p align="left">
-<a href="https://linkedin.com/in/isuru-sasanga-etampawala" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Isuru Etampawala" /></a>
-<a href="mailto:ietampawala2002@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p>
+  <strong>Computer Science (Hons) Undergraduate</strong> · University of Peradeniya<br />
+  Building minimal, high-craft web platforms, AI workflows, and hardware prototypes from Kandy, Sri Lanka.
 </p>
+
+<p>
+  <a href="https://noveira.site"><img src="https://img.shields.io/badge/Noviera_Technologies-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Noviera Technologies" /></a>
+  <a href="https://linkedin.com/in/isuru-sasanga-etampawala"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:ietampawala2002@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</p>
+
+</div>
+
+---
+
+### About
+
+- **Co-Founder** at [Noviera Technologies](https://noveira.site), shipping production web platforms, POS suites, and AI-powered civic tools.
+- **Web Developer & Graphic Designer** at the Career Guidance Unit, University of Peradeniya ([cgu.pdn.ac.lk](https://cgu.pdn.ac.lk)).
+- **Research Focus:** Next-generation wireless networking (**Wi-Fi 8 / IEEE 802.11bn**), computer graphics, and applied AI.
+
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+**Full-Stack & Web**
+
+[![Web Stack](https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,supabase,nodejs,php,mysql&theme=dark)](https://skillicons.dev)
+
+**Systems, AI, Graphics & Embedded**
+
+[![Systems Stack](https://skillicons.dev/icons?i=py,cpp,cs,java,unity,opencv,arduino,linux&theme=dark)](https://skillicons.dev)
+
+**Infrastructure & Design**
+
+[![Tools Stack](https://skillicons.dev/icons?i=git,cloudflare,netlify,digitalocean,ai,ps,latex&theme=dark)](https://skillicons.dev)
+
+</div>
+
+---
+
+### Selected Projects
+
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| [**Boarding.lk**](https://boardinglk.netlify.app) | Real-time student accommodation marketplace PWA with interactive map discovery. | `Next.js 14` `Supabase` `Leaflet.js` |
+| [**ScaleSmart**](https://scalesmart.noveira.site) | Scientific graph scale calculator that exports print-ready vector A4 PDFs. | `Next.js` `TypeScript` `Tailwind CSS` |
+| **Kandyan Cultural Center** | Full-stack POS, e-commerce, thermal label printing, and workshop booking suite. | `Next.js` `Supabase` `PayHere` |
+| [**UoP CGU Portal**](https://cgu.pdn.ac.lk) | Redesigned institutional web platform with a custom CMS and modular PHP template. | `PHP` `MySQL` `Tailwind CSS` |
+| **Interstellar 3D Simulation** | Two-stage interactive black hole event horizon and 5D Tesseract simulation. | `C++` `OpenGL` |
+| **VR/AR Hand-Tracking Glove** | Wearable IMU gesture-capture prototype streaming spatial data into 3D scenes. | `ESP32` `C++` `Unity C#` |
+| **10-K Financial AI Pipeline** | Multi-agent workflow for extracting and analyzing corporate SEC 10-K filings. | `Python` `Multi-Agent AI` |
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=isurusasangaetam&show_icons=true&theme=transparent&hide_border=true&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isurusasangaetam&layout=compact&theme=transparent&hide_border=true&title_color=E6EDF3&text_color=8B949E" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=isurusasangaetam&theme=transparent&hide_border=true&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+</div>
